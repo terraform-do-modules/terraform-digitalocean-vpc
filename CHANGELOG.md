@@ -1,3 +1,8 @@
+## [v1.0.9] - 2026-12-14
+### :wrench: Chores
+- [`cce8adc`](https://github.com/terraform-do-modules/terraform-digitalocean-vpc/commit/cce8adcdd7b42a501ddd6929e03a53eb1b48451d) - **deps**: bump clouddrove/github-shared-workflows/.github/workflows/security-checkov.yml *(commit by [@dependabot[bot]](https://github.com/apps/dependabot))*
+
+
 ## [v1.0.8] - 2026-11-16
 ### :wrench: Chores
 - [`d19c5d2`](https://github.com/terraform-do-modules/terraform-digitalocean-vpc/commit/d19c5d2ad98ea6b01fe9b490bab5d58329c3dfa7) - **deps**: bump terraform-do-modules/labels/digitalocean *(commit by [@dependabot[bot]](https://github.com/apps/dependabot))*
@@ -55,3 +60,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 [1.0.0]: https://github.com/terraform-do-modules/terraform-digitalocean-vpc/compare/0.0.1...1.0.0
 [v1.0.8]: https://github.com/terraform-do-modules/terraform-digitalocean-vpc/compare/v1.0.7...v1.0.8
+[v1.0.9]: https://github.com/terraform-do-modules/terraform-digitalocean-vpc/compare/v1.0.8...v1.0.9
