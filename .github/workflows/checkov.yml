@@ -9,7 +9,7 @@ on:
 jobs:
   checkov:
     if: github.actor != 'dependabot[bot]'
-    uses: clouddrove/github-shared-workflows/.github/workflows/security-checkov.yml@v2.1.9
+    uses: clouddrove/github-shared-workflows/.github/workflows/security-checkov.yml@v2.2.0
     with:
       directory: '.'
       continue_on_error: 'true'
